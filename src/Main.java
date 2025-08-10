@@ -25,7 +25,6 @@ public class Main {
         System.out.println("****************************************\n");
 
         int opcao = 0;
-
         while (opcao != 4) {
             System.out.println("Selecione uma opção: ");
             System.out.println("1 - Consultar saldo");
